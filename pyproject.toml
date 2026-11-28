@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trendseeker"
+version = "1.0.0"
+description = "Multi-source trend-research CLI: keyless public sources + local exports, transparent engagement scoring, ranked reports."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jahanzaib Yousaf", email = "CyberBoy50@users.noreply.github.com" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+trendseeker = "trendseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["trendseeker*"]

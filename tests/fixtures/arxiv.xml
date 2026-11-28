@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <entry>
+    <title>Attention Is All You Need, Revisited</title>
+    <summary>We revisit the transformer architecture and show new results.</summary>
+    <published>2026-11-20T10:00:00Z</published>
+    <author><name>Jane Doe</name></author>
+    <author><name>John Smith</name></author>
+    <link href="http://arxiv.org/abs/2611.00001v1" rel="alternate" type="text/html"/>
+    <category term="cs.LG"/>
+  </entry>
+  <entry>
+    <title>Small Models, Big Gains</title>
+    <summary>Distillation results for small language models.</summary>
+    <published>2026-11-25T08:30:00Z</published>
+    <author><name>Ada Lovelace</name></author>
+    <link href="http://arxiv.org/abs/2611.00002v1" rel="alternate" type="text/html"/>
+    <category term="cs.CL"/>
+  </entry>
+</feed>
